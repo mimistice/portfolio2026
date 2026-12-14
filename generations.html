@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generations</title>
+  <link rel="stylesheet" href="generations.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <a href="1selectedworks.html">Back</a>
+
+  <h1>Generations</h1>
+
+  <p>Mimi Stice</p>
+  <p>2025–2026</p>
+  <p>Sculpture Series</p>
+
+  <p>
+    Generations explores inheritance, ancestry, and the
+    ways identity is shaped across generations through
+    biological, cultural, and spiritual lineage.
+  </p>
+
+</div>
+
+<div class="right">
+  <img id="photo" src="Kamila_Stice_Generations_2026_11x12x43_ceramic_hair.png"
+       onclick="nextPhoto()">
+  <p>Click image for next photo</p>
+</div>
+
+<script>
+  let photos = [
+    "Kamila_Stice_Generations_2026_11x12x43_ceramic_hair.png",
+    "Kamila_Stice_Generations1.png",
+    "FeltBall4_5.png",
+    "Fountain.jpg"
+  ];
+
+  let number = 0;
+
+  function nextPhoto() {
+    number = (number + 1) % photos.length;
+    document.getElementById("photo").src = photos[number];
+  }
+</script>
+
+</body>
+</html>

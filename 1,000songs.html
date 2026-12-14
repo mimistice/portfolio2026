@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>1,000 Songs in Your Pocket</title>
+  <link rel="stylesheet" href="1000songs.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <a href="1selectedworks.html">Back</a>
+
+  <h1>1,000 Songs in Your Pocket</h1>
+
+  <p>Francisco Fierro and Mimi Stice</p>
+  <p>2026</p>
+  <p>Two-Person Exhibition</p>
+  <p>BYU Weight Room Gallery</p>
+
+  <p>
+    1,000 Songs in Your Pocket explores nostalgia and early
+    2000s technology, reflecting on how we experienced music,
+    media, and entertainment before the age of algorithms.
+  </p>
+
+</div>
+
+<div class="right">
+
+  <img id="photo" src="1,0001.WEBP" onclick="nextPhoto()">
+
+  <p>Click image for next photo</p>
+
+</div>
+
+<script>
+  let photos = [
+    "1,0001.WEBP",
+    "1,0002.WEBP",
+    "1,0004.WEBP",
+    "1,0005.WEBP",
+    "1,0006.WEBP",
+    "1000comingsoon.png",
+    "1000control.png",
+    "1000computerlab.png",
+    "1000crttv 2.png",
+    "1000dvd.png",
+    "1000ipod.png",
+    "1000telephone.png"
+  ];
+
+  let number = 0;
+
+  function nextPhoto() {
+    number = (number + 1) % photos.length;
+    document.getElementById("photo").src = photos[number];
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hair Studies</title>
+  <link rel="stylesheet" href="hairstudies.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <a href="1selectedworks.html">Back</a>
+
+  <h1>Hair Studies</h1>
+
+  <p>Mimi Stice</p>
+  <p>2025–2026</p>
+  <p>Photography Series</p>
+
+  <p>
+    Hair Studies is a photographic series exploring
+    the use of hair as a material through experimentation &
+    manipulation.
+  </p>
+
+</div>
+
+<div class="right" onclick="nextPhoto()">
+
+  <img id="photo" src="WalkingShoes.png">
+
+  <video id="video" controls onclick="event.stopPropagation()" style="display:none"></video>
+
+</div>
+
+<script>
+  let files = [
+    "WalkingShoes.png",
+    "hairShoe.png",
+    "shoeeeeee.mp4",
+    "Hair Studies 3_2025.png",
+    "Motherweight_2_2025.png",
+    "Motherweight _1_2025.png",
+    "Hair pulling.mp4"
+  ];
+
+  let number = 0;
+
+  function nextPhoto() {
+    number = (number + 1) % files.length;
+
+    let file = files[number];
+    let photo = document.getElementById("photo");
+    let video = document.getElementById("video");
+
+    video.pause();
+
+    if (file.endsWith(".mp4")) {
+      photo.style.display = "none";
+      video.style.display = "block";
+      video.src = file;
+    } else {
+      video.style.display = "none";
+      photo.style.display = "block";
+      photo.src = file;
+    }
+  }
+</script>
+
+</body>
+</html>

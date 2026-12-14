@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>First Woman</title>
+  <link rel="stylesheet" href="firstwoman.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <a href="1selectedworks.html">Back</a>
+
+  <h1>First Woman</h1>
+
+  <p>Olivia Christensen & Mimi Stice</p>
+  <p>2026</p>
+  <p>BYU Art Building Galleries</p>
+
+  <p>
+    First Woman explores inheritance through belief, ritual,
+    mythology, and sacred stories. Using hair as a material,
+    the exhibition considers identity, intimacy, and the
+    traditions passed between generations of women.
+  </p>
+
+</div>
+
+<div class="right">
+
+  <img id="photo" src="FW1_2.png" onclick="nextPhoto()">
+
+  <p>Click image for next photo</p>
+
+</div>
+
+<script>
+  let photos = [
+    "FW1_2.png",
+    "FW2_1.png",
+    "FW3_1.png",
+    "FW4_1.png",
+    "FW5_1.png",
+    "FW6_1.png",
+    "FW7_1.png",
+    "FW8_1.png",
+    "FW9_1.png",
+    "FW10_1.png"
+  ];
+
+  let number = 0;
+
+  function nextPhoto() {
+    number = (number + 1) % photos.length;
+    document.getElementById("photo").src = photos[number];
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>A Collection of Monotypes</title>
+  <link rel="stylesheet" href="monotypes.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <a href="1selectedworks.html">Back</a>
+
+  <h1>A Collection of Monotypes</h1>
+
+  <p>Mimi Stice</p>
+  <p>2026</p>
+  <p>Solo Exhibition</p>
+  <p>Foxglove — Downtown Provo Art Stroll</p>
+
+  <p>
+    A Collection of Monotypes made for solo show at Foxglove Florals
+  </p>
+
+</div>
+
+<div class="right" onclick="nextPhoto()">
+  <img id="photo" src="foxglove1.jpg">
+</div>
+
+<script>
+  let photos = [
+    "foxglove1.jpg",
+    "Floxglove2.jpg",
+    "foxglove3.jpg",
+    "Foxglove5.jpg",
+    "Foxglove6.jpg",
+    "Foxglove8.jpg",
+    "Foxhlove9.jpg"
+  ];
+
+  let number = 0;
+
+  function nextPhoto() {
+    number = (number + 1) % photos.length;
+    document.getElementById("photo").src = photos[number];
+  }
+</script>
+
+</body>
+</html>

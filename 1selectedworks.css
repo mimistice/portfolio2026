@@ -1,0 +1,29 @@
+
+body {
+  margin: 0;
+  display: flex;
+  font-family: monospace;
+}
+
+.left {
+  width: 50%;
+  padding: 40px;
+}
+
+.right {
+  width: 50%;
+  height: 100vh;
+  background: #bcdcf0;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+a {
+  color: black;
+}
+
+.right a {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
